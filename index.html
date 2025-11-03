@@ -126,15 +126,11 @@ print(f"\nAverage Waiting Time: {avg_wt:.2f}")
 print(f"Average Turnaround Time: {avg_tat:.2f}")
     }
 }
-        </code></pre>
-    </div>
 
 
 
-<div class="snippet">
-        <b>ROUND ROBIN:</b>
-        <pre><code>
-ROUND ROBIN 
+            
+       ROUND ROBIN 
 # Program to implement Round Robin CPU Scheduling Algorithm
 # Step 1: Start
 # Step 2: Declare the array size (not explicitly needed in Python, we'll use lists)
@@ -185,14 +181,12 @@ for i in range(n):
 print(f"\nAverage Waiting Time: {avg_waiting_time}")
 print(f"Average Turnaround Time: {avg_turnaround_time}")
 # Step 9: Stop
-        </code></pre>
-    </div>
 
 
 
-<div class="snippet">
-        <b>BANKERS ALGO</b>
-        <pre><code>
+
+
+
 BANKER’S ALGORITHM 
 def is_safe_state(processes, available, max_demand, allocation):
     n = len(processes)
@@ -262,13 +256,14 @@ if __name__ == "__main__":
     main()
 
 
-        </code></pre>
-    </div>
 
 
- <div class="snippet">
-        <b>MEMORY ALLOCATION</b>
-        <pre><code>
+
+
+
+
+
+
 MEMORY ALLOCATION [ FITS ]
 def allocate(method, blocks, procs):
     print(f"\n{method.upper()} FIT ALGORITHM:")
@@ -316,14 +311,16 @@ if __name__ == "__main__":
     allocate("worst", blocks.copy(), procs)
 
 
-        </code></pre>
-    </div>
 
 
 
-<div class="snippet">
-        <b>PAGE REPLACEMENT</b>
-        <pre><code>
+
+
+
+
+
+
+
 PAGE REPLACEMENT ALGORITHM 
 def fifo(requests, total_frames):
     print("\n__________FIRST IN FIRST OUT__________")
@@ -397,13 +394,17 @@ if __name__ == "__main__":
     optimal(requests, total_frames)
     lru(requests, total_frames)
 
-        </code></pre>
-    </div>
 
 
-<div class="snippet">
-        <b>IO SCHEDULING</b>
-        <pre><code>
+
+
+
+
+
+
+
+
+
 I/O SCHEDULING ALGO 
 def fcfs(queue, head):
     print("\n__________FCFS__________")
@@ -456,10 +457,7 @@ if __name__ == "__main__":
     fcfs(queue, head)
     sstf(queue, head)
     scan(queue, head, disk_size, "left")
-
-
-
-        </code></pre>
+  </code></pre>
     </div>
 
 
@@ -478,3 +476,4 @@ greet()
     <!-- Add more snippets here -->
 </body>
 </html>
+
